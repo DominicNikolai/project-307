@@ -11,6 +11,5 @@ export default defineConfig({
   site: 'https://dominicnikolai.github.io/project-307/'
 
 
-  //Localhost
   // site: 'http://localhost:4321/'
 });
