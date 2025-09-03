@@ -11,7 +11,6 @@ export default defineConfig({
   site: 'https://dominicnikolai.github.io/project-307/'
 
   //Deploy 20 Projects
-  // site: 'https://20essentials.github.io/20-projects-with-css/'
 
   //Localhost
   // site: 'http://localhost:4321/'
